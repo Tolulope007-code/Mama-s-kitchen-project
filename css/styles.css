@@ -1,0 +1,396 @@
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1100px;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f5ef
+    color: black;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #8b4513;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2b1b12;
+}
+
+nav a:hover {
+    color: #8b4513;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)), url("../Img/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    min-height: 450px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    background-color: rgb(216, 69, 15);
+    color: white;
+    padding: 9px 26px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 16px;
+}
+
+.btn:hover {
+    background-color: rgb(255, 68, 0);
+}
+
+.hero p {
+    font-size: 22px;
+}
+
+.features {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 30px;
+    margin-bottom: 24px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #e0d5c5;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.card h3 {
+     color: rgb(216, 69, 15);
+     margin-bottom: 8px;
+}
+
+.features, .popular {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.features h2, .popular h2 {
+    font-size: 30px;
+    margin-bottom: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e0d5c5;
+}
+
+thead {
+    background-color: rgb(216, 69, 15);
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #faf3e8;
+}
+
+tbodytr:hover {
+    background-color: #f0e2cc;
+}
+
+footer {
+    background-color: #2b1b12;
+    color: #e8d5c2;
+    text-align: center;
+    padding: 24px 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #e8d5c2;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+nav a.active {
+    color: orangered;
+    font-weight: bold;
+}
+
+tfoot td {
+    text-align: center;
+    font-size: 14px;
+    color: #6b5444;
+}
+
+.food-grid figure {
+    margin: 0;
+}
+
+.food-grid figcaption {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    padding: 0 20px;
+}
+
+.food-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.food-grid figure {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.food-grid img {
+    transition: transform 0.4s;
+}
+
+.food-grid figure:hover img {
+    transform: scale(1.05);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+    gap: 12px;
+    padding: 0 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.gallery figure {
+    margin: 0;
+}
+
+.wide {
+    grid-column: span 2;
+}
+
+.tall {
+    grid-row: span 2;
+}
+
+.full {
+    grid-column: span 3;
+}
+
+.gallery figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.gallery img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     display: block;
+     
+}
+
+.features, .popular, .gallery-section, .order-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.features h2, .popular h2, .gallery-section h2, .order-section{
+    font-size: 30px;
+    margin-bottom: 24px;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #e0d5c5;
+    border-radius: 8px;
+    text-align: left;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+}
+
+legend {
+    color: #8b4513;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 8px;
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #6b5444;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c9b8a6;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #8b4513;
+    box-shadow: 0 0 0 3px rgba(139,69,19,0.2);
+}
+
+form .btn {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.options label {
+    display: inline-block;
+    margin-top: 6px;
+    margin-right: 20px;
+    font-size: 15px;
+    color: #2b1b12;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #8b4513;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 20px;
+    }
+
+        .hero {
+            min-height: 300px;
+            padding: 50px 20px
+        }
+
+        .hero h1 {
+            font-size: 32px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .cards {
+            flex-direction: column;
+        }
+
+        th, td {
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        .food-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .gallery {
+            grid-template-columns: repeat(2,1fr);
+            grid-auto-rows: 180px;
+        }
+
+        .full {
+            grid-column: span 2;
+        }
+
+        .features, .popular, .gallery-section, .order-section {
+            padding: 30px 15px;
+        }
+
+        form {
+            padding: 15px;
+        }
+
+        .options label {
+            display: block;
+            margin-right: 0;
+        }
+
+        input[type="text"]
+        input[type="email"]
+        input[type="tel"]
+        select,
+        textarea {
+            font-size: 16px;
+        }
+    }
+
+

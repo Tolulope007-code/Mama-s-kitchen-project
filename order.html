@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>place your orders here for Mama's kitchen resturant</title>
+    <link rel="icon" href="Img/favicon.png">
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <header>
+        
+        <nav>
+            <h2 class="logo">Mama's Kitchen</h2> 
+            <ul>
+            <li><a href="index.html">Home</a></li>
+           <li><a href="menu.html">Menu</a></li> 
+          <li><a href="gallery.html">Gallery</a></li>  
+           <li><a href="order.html" class="active">Order</a></li> 
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="order-section">
+                <h2>Place your order</h2>
+
+        <form action="https://httpbin.org/get" method="get">
+            <fieldset>
+                <legend>order details</legend>
+                <p><label for="first Name">First Name:</label>
+                    <br>
+                    <input type="text" name="first name" id="first Name" placeholder="Tolulope" required autofocus>
+                </p>
+
+                <p>
+                   <label for="email">Email:</label>
+                   <br>
+                   <input type="email" name="email" id="email" placeholder="badguy@gmail.com" required> 
+                </p>
+                <p>
+                   <label for="phone">Phone</label>
+                   <br>
+                   <input type="tel" name="phone" id="phone" pattern="[0-9]{4}[0-9]{3}[0-9]{4}" placeholder="08123456789" required>
+                </p>
+                <p>
+                    <label for="food">Choose food</label>
+                    <br>
+                    <input type="text" name="food" id="food" list="food list" placeholder="Jollof rice">
+                    <datalist id="food list">
+                        <option value="Jollof rice">
+                        <option value="Fried rice">
+                        <option value="Egusi and pounded yam">
+                        <option value="Suya">
+                        <option value="Fried chicken">
+                    </datalist>  
+                </p>
+            </fieldset>
+                
+                <legend>Delivery option</legend>
+                <div class="options">
+                    <input type="radio" name="Delivery option" id="delivery" value="delivery">
+                    <label for="delivery">Delivery</label>
+
+                    <input type="radio" name="Delivery option" id="pick up" value="pick up">
+                    <label for="pick up">Pick up</label>
+                </div>
+            
+            <br>
+        
+                <legend>Extras</legend>
+                <div class="options">
+                    <input type="checkbox" name="extras" id="extra drink" value="extra drink">
+                    <label for="extra drink">Extra drink</label>
+
+                    <input type="checkbox" name="extras" id="extra meat" value="extra meat">
+                    <label for="extra meat">Extra meat</label>
+                </div>
+        
+            <br>
+                <legend>Message</legend>
+                <br>
+                <textarea name="Message" id="message" cols="30" rows="10">Type your message here</textarea>
+            
+            <br>
+            <button type="submit" class="btn">Submit</button>
+        </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Instagram  Whatsapp  Facebook</p>
+        &copy; 2026 Mama's Kitchen
+    </footer>
+</body>
+</html>
